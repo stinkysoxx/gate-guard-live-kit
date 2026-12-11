@@ -1,0 +1,46 @@
+GATE GUARD LIVE - CHECKLIST BEFORE LIVE
+=======================================
+
+The full guide is in README.en.md (Malay: README.md).
+
+BEFORE LIVE (in this order)
+[ ] 1. Make sure the laptop is charged and the internet is stable.
+[ ] 2. Double-click "1 MULA LIVE.bat". Wait for the SEDIA ("ready") box.
+       The link is already copied.
+[ ] 3. Open Roblox and join your private server. Press F11 for full screen.
+[ ] 4. If the SEDIA box says the link was sent to the game automatically, skip this step.
+       Otherwise, BEFORE pressing GO LIVE: press the gear button (⚙) at the top left.
+       Delete the old link -> press Ctrl+V -> press SIMPAN & SAMBUNG -> close the panel.
+       You do not need to fill in the TikTok name and token again.
+       The antenna icon turns ORANGE (waiting for you to start the live). This is normal.
+[ ] 5. Open TikTok LIVE Studio. Choose the VERTICAL (portrait) layout.
+       Add source: Game Capture -> Roblox. Crop the left and right sides, keep the middle.
+[ ] 6. Press GO LIVE on TikTok.
+[ ] 7. Within 30 seconds the antenna icon turns GREEN. You are all set.
+[ ] 8. Show the gift list images (overlay folder) on the left and right of the stream.
+[ ] 9. Press 1 to hold your weapon. Have fun!
+
+ANTENNA ICON COLOURS
+  Green  = connected to TikTok, ready
+  Orange = connecting, or you have not started the live (wait, it retries every 30 seconds)
+  Red    = the black window is closed, or the link/token is wrong (repeat steps 2 and 4)
+  Grey   = settings not filled in (repeat step 4)
+
+CONTROLS
+  1            hold / put away weapon
+  Left click   shoot (hold for continuous fire)
+  Mouse wheel  zoom camera (close = first-person, far = top-down)
+  Left Alt     hold to free the mouse (to press buttons)
+  2            spanner: hold left click near a shield to repair it
+  Space        press = jump, hold = fly. Ctrl = go down.
+  P            turn auto-play on/off
+  Game Over    press GAME BARU when you are ready
+
+AFTER LIVE
+[ ] End the live on TikTok.
+[ ] Close the black window (connector program).
+
+DO NOT
+  - Do not close the black window during the live.
+  - Do not share your token or the bridge\config.json file with anyone.
+  - Do not use "2 UJI TANPA LIVE.bat" during a live (it sends fake likes and gifts).

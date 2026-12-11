@@ -1,0 +1,46 @@
+GATE GUARD LIVE - SENARAI SEMAK SEBELUM LIVE
+============================================
+
+Panduan penuh ada dalam fail README.md.
+
+SEBELUM LIVE (ikut urutan)
+[ ] 1. Pastikan laptop dicas dan internet stabil.
+[ ] 2. Klik dua kali "1 MULA LIVE.bat". Tunggu kotak SEDIA.
+       Link sudah disalin secara automatik.
+[ ] 3. Buka Roblox dan masuk ke private server anda. Tekan F11 untuk skrin penuh.
+[ ] 4. Jika kotak SEDIA kata link "dihantar ke game secara automatik", langkau langkah ini.
+       Jika tidak, SEBELUM tekan GO LIVE: tekan butang gear (⚙) di atas kiri.
+       Padam link lama -> tekan Ctrl+V -> tekan SIMPAN & SAMBUNG -> tutup panel.
+       Nama TikTok dan token tidak perlu diisi semula.
+       Ikon antena akan jadi OREN (sedang menunggu anda mula live). Ini perkara biasa.
+[ ] 5. Buka TikTok LIVE Studio. Pilih susun atur MENEGAK (portrait).
+       Tambah sumber: Game Capture -> Roblox. Potong bahagian kiri dan kanan, tinggalkan bahagian tengah.
+[ ] 6. Tekan GO LIVE di TikTok.
+[ ] 7. Dalam masa 30 saat, ikon antena jadi HIJAU. Semua sudah siap.
+[ ] 8. Paparkan gambar senarai gift (folder overlay) di tepi kiri dan kanan stream.
+[ ] 9. Tekan 1 untuk pegang senjata. Selamat bermain!
+
+MAKSUD WARNA IKON ANTENA
+  Hijau  = sudah bersambung dengan TikTok, siap
+  Oren   = sedang menyambung, atau anda belum mula live (tunggu, ia cuba lagi setiap 30 saat)
+  Merah  = tetingkap hitam tertutup, atau link/token salah (ulang langkah 2 dan 4)
+  Kelabu = tetapan belum diisi (ulang langkah 4)
+
+KAWALAN
+  1            pegang / simpan senjata
+  Klik kiri    tembak (tekan lama untuk tembak berterusan)
+  Roda tetikus zum kamera (dekat = pandangan mata, jauh = pandangan atas)
+  Left Alt     tekan lama untuk lepaskan tetikus (untuk tekan butang)
+  2            spana: tekan lama klik kiri dekat perisai untuk baiki
+  Space        tekan = lompat, tekan lama = terbang. Ctrl = turun.
+  P            hidup/matikan main automatik
+  Game Over    tekan GAME BARU apabila sudah bersedia
+
+SELEPAS LIVE
+[ ] Tamatkan live di TikTok.
+[ ] Tutup tetingkap hitam (program penyambung).
+
+JANGAN
+  - Jangan tutup tetingkap hitam semasa live.
+  - Jangan kongsi token atau fail bridge\config.json dengan sesiapa.
+  - Jangan guna "2 UJI TANPA LIVE.bat" semasa live (ia hantar like dan gift olok-olok).

@@ -1,0 +1,20 @@
+{
+  "name": "gate-guard-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TikTok LIVE -> Roblox bridge untuk Gate Guard LIVE (polling HTTP)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "sim": "node index.js --sim",
+    "live": "node index.js --tunnel",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "tiktok-live-connector": "^2.5.0"
+  },
+  "type": "module"
+}
